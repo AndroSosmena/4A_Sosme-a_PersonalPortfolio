@@ -3,53 +3,87 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Andro Sosmeña Jr. | Portfolio</title>
+<title>4A_Sosmeña_PersonalPortfolio | BSBA Marketing Management</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:#0f0f1a;color:white;overflow-x:hidden}
-.bg{position:fixed;inset:0;z-index:-1;background:linear-gradient(45deg,#ff2b2b,#ff6b00,#7b2bff,#ff2b2b);background-size:400% 400%;animation:move 10s ease infinite;opacity:.22}
-@keyframes move{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-nav{display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:rgba(0,0,0,.6);backdrop-filter:blur(10px);position:sticky;top:0;z-index:10}
-.logo{font-weight:900;font-size:22px}.logo span{color:#ff2b2b}
-.clock-box{background:#ff2b2b;padding:8px 14px;border-radius:20px;font-weight:800;font-size:14px;box-shadow:0 0 20px #ff2b2b}
-.hero{text-align:center;padding:50px 20px}
-.profile{width:230px;height:230px;object-fit:cover;object-position:top;border-radius:50%;border:5px solid #ff2b2b;box-shadow:0 0 0 6px #fff,0 0 50px #ff2b2b;animation:float 3s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-.hero h1{font-size:42px;margin-top:20px}.hero h1 span{color:#ff6b00}
-.hero p{opacity:.85;margin-top:8px;font-size:17px}
-.badge{display:inline-block;margin-top:14px;background:white;color:black;padding:8px 16px;border-radius:20px;font-weight:800;font-size:13px}
-section{max-width:900px;margin:25px auto;padding:28px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:20px;backdrop-filter:blur(10px)}
-h2{color:#ffb800;margin-bottom:12px}h2 span{color:#ff2b2b}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:#1c1c2e;padding:18px;border-radius:14px;border-left:4px solid #ff2b2b}.card b{color:#ffb800}
-.skill{margin:10px 0}.bar{height:10px;background:#333;border-radius:10px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#ff2b2b,#ffb800);border-radius:10px}
-a.btn{display:inline-block;background:#ff2b2b;color:white;padding:12px 22px;border-radius:25px;text-decoration:none;font-weight:800;margin-top:12px}
-footer{text-align:center;padding:25px;opacity:.7;font-size:13px}
-@media(max-width:600px){.grid{grid-template-columns:1fr}.hero h1{font-size:32px}}
+body{background:#0a0a0a;color:#fff}
+a{color:inherit;text-decoration:none}
+.topbar{background:#000;border-bottom:1px solid #222;padding:10px 4%;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;position:sticky;top:0;z-index:50}
+.topbar b{color:#fff}.topbar span{color:#aaa;margin:0 8px}
+.topbar .right{color:#e8c55a;font-weight:700}
+.topbar .right b{color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 4%;border-bottom:1px solid #222;background:#0a0a0a;position:sticky;top:36px;z-index:49}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{width:48px;height:48px;border:1px solid #e8c55a;border-radius:10px;display:grid;place-items:center;font-weight:900;color:#e8c55a;font-size:20px;background:#141400}
+.logo b{font-size:19px;letter-spacing:1px}.logo small{color:#e8c55a;font-size:10px;letter-spacing:3px}
+.menu{display:flex;gap:22px;font-size:14px;color:#ccc;flex-wrap:wrap}.menu a:hover{color:#e8c55a}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:55px 4%;max-width:1250px;margin:auto;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:45px 45px}
+.pill{display:inline-block;border:1px solid #4a3f1a;background:#1a1605;color:#e8c55a;padding:8px 14px;border-radius:20px;font-size:12px;font-weight:800;letter-spacing:1px}
+.hero h1{font-size:78px;line-height:.95;margin:18px 0}.hero h1 span{color:#e8c55a}
+.quote{font-size:22px;font-weight:700;line-height:1.4}
+.hero p.desc{color:#bbb;line-height:1.7;margin-top:20px;font-size:16px}.hero p.desc b{color:#fff}
+.btns{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+.btn{background:#e8c55a;color:#000;padding:13px 22px;border-radius:30px;font-weight:800;font-size:14px}
+.btn2{border:1px solid #333;padding:13px 22px;border-radius:30px;font-weight:700;font-size:14px}
+.stats{display:flex;gap:30px;margin-top:30px}.stats b{font-size:22px}.stats small{color:#888;display:block;font-size:12px}
+.hero-img{border:1px solid #333;border-radius:18px;padding:12px;background:#111}
+.hero-img img{width:100%;height:520px;object-fit:cover;object-position:top;border-radius:12px;display:block}
+section{max-width:1250px;margin:auto;padding:45px 4%}
+h2{font-size:32px;margin-bottom:8px}h2 span{color:#e8c55a}.sub{color:#888;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}.card{background:#141414;border:1px solid #222;padding:22px;border-radius:16px}.card b{color:#e8c55a}.card p{color:#bbb;margin-top:8px;line-height:1.6;font-size:14px}
+.tag{display:inline-block;background:#1f1a05;color:#e8c55a;border:1px solid #4a3f1a;padding:6px 12px;border-radius:20px;font-size:12px;margin:4px 4px 0 0}
+footer{border-top:1px solid #222;padding:22px 4%;text-align:center;color:#888;font-size:13px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero h1{font-size:52px}.hero-img img{height:420px}.grid{grid-template-columns:1fr}.menu{display:none}nav{top:0}}
 </style>
 </head>
 <body>
-<div class="bg"></div>
-<nav><div class="logo">ANDRO<span>.DEV</span></div><div class="clock-box" id="clock">Loading time...</div></nav>
-<div class="hero">
-<img src="Profile.jpg" alt="Andro Sosmeña Jr." class="profile">
-<h1>Hi, I'm <span>Andro Sosmeña Jr.</span></h1>
-<p>BSIT Student • Future Developer • From Opol, Misamis Oriental</p>
-<div class="badge">🔴 LIVE • OPOL, PHILIPPINES • <span id="date2"></span></div><br>
-<a class="btn" href="mailto:andrososmena@gmail.com">Contact Me →</a>
+
+<div class="topbar">
+<div><b>4A_Sosmeña_PersonalPortfolio</b><span>|</span> BSBA Marketing Management <span>•</span> Section 4A</div>
+<div class="right">📍 Opol, Misamis Oriental, PH <span>|</span> <b id="topClock">--:--:-- PM PHT</b></div>
 </div>
-<section><h2><span>01.</span> About Me</h2><p>I'm Andro, a 2nd Year BSIT student. I love building websites, learning new tech, and turning ideas into real projects. My goal is to become a full-stack developer and build apps that help people in Mindanao.</p></section>
-<section><h2><span>02.</span> My Projects</h2><div class="grid"><div class="card"><b>🎨 Personal Portfolio</b><p>This website! Built with HTML, CSS & GitHub Pages.</p></div><div class="card"><b>📚 Student System</b><p>A simple system to manage student records.</p></div><div class="card"><b>🍔 Food Ordering UI</b><p>Clean and modern UI design for food ordering.</p></div><div class="card"><b>🎮 Mini Game</b><p>Fun browser game made with JavaScript.</p></div></div></section>
-<section><h2><span>03.</span> My Skills</h2><div class="skill">HTML & CSS<div class="bar"><div class="fill" style="width:90%"></div></div></div><div class="skill">JavaScript<div class="bar"><div class="fill" style="width:70%"></div></div></div><div class="skill">Python / Java<div class="bar"><div class="fill" style="width:65%"></div></div></div><div class="skill">Video Editing<div class="bar"><div class="fill" style="width:80%"></div></div></div></section>
-<section><h2><span>04.</span> Contact</h2><p>📧 andrososmena@gmail.com<br>📍 Opol, Misamis Oriental, Philippines<br>📱 Facebook: Andro Sosmeña Jr.</p></section>
-<footer>© 2026 Andro Sosmeña Jr. • Made with ❤️ in Opol • <span id="clock2"></span></footer>
+
+<nav>
+<div class="logo"><div class="logo-icon">AS</div><div><b>ANDRO SOSMEÑA JR.</b><br><small>SECTION 4A • PORTFOLIO</small></div></div>
+<div class="menu"><a href="#home">Home</a><a href="#about">About Me</a><a href="#education">Education</a><a href="#skills">My Skills</a><a href="#experience">My Experiences</a><a href="#achievements">Achievements</a><a href="#hobbies">My Hobbies</a><a href="#goals">My Goals</a><a href="#community">Community</a></div>
+</nav>
+
+<div class="hero" id="home">
+<div>
+<div class="pill">👑 DIGITAL PORTFOLIO • SECTION 4A</div>
+<h1>Andro <span>Sosmeña Jr.</span></h1>
+<div class="quote">“Creative Marketing Mind. Driven Leader. Building Brands With Purpose.”</div>
+<p class="desc">Welcome to my digital portfolio. I am a <b>BSBA Marketing Management</b> student at <b>Opol Community College</b>, Section 4A, an aspiring marketer and entrepreneur. I combine creativity, strategy, and hard work to create ideas that connect with people and help local businesses grow.</p>
+<div class="btns"><a class="btn" href="#about">Explore My Story →</a><a class="btn2" href="#community">My Community</a></div>
+<div class="stats"><div><b>4A</b><small>SECTION</small></div><div><b>BSBA</b><small>MARKETING MANAGEMENT</small></div><div><b>OPOL</b><small>MISAMIS ORIENTAL</small></div></div>
+</div>
+<div class="hero-img"><img src="Profile.jpg" alt="Andro Sosmeña Jr."></div>
+</div>
+
+<section id="about"><h2>About <span>Me</span></h2><p class="sub">Who is Andro?</p><div class="card"><p>Hi! I'm <b style="color:#fff">Andro Sosmeña Jr.</b> from Opol, Misamis Oriental. I'm a BSBA Marketing Management student, Section 4A at Opol Community College. I love marketing, branding, content creation, and talking to people. My dream is to become a marketing professional who helps small businesses in Mindanao grow through smart and creative strategies.</p><br><span class="tag">📍 Opol, Misamis Oriental</span><span class="tag">🎓 Opol Community College</span><span class="tag">💼 BSBA Marketing Management</span></div></section>
+
+<section id="education"><h2>My <span>Education</span></h2><p class="sub">My academic journey</p><div class="grid"><div class="card"><b>🎓 College - Present</b><p><b style="color:#fff">Opol Community College</b><br>BSBA Marketing Management - Section 4A<br>Opol, Misamis Oriental</p></div><div class="card"><b>🏫 Senior High School</b><p>Graduated with focus on business and communication. Learned the basics of marketing and entrepreneurship.</p></div><div class="card"><b>📚 Junior High School</b><p>Built my confidence in speaking, leadership, and teamwork.</p></div></div></section>
+
+<section id="skills"><h2>My <span>Skills</span></h2><p class="sub">What I can do</p><div class="grid"><div class="card"><b>📣 Marketing & Branding</b><p>Creating brand ideas, taglines, and campaigns that people remember.</p></div><div class="card"><b>📱 Social Media</b><p>Content creation, posting strategy, and promoting products on Facebook & TikTok.</p></div><div class="card"><b>🎨 Canva & Editing</b><p>Posters, logos, and short videos for promotion.</p></div><div class="card"><b>🤝 Sales & Communication</b><p>Confident in talking to customers and presenting ideas.</p></div><div class="card"><b>📊 Market Research</b><p>Survey, understanding customer needs, and analyzing trends.</p></div><div class="card"><b>💻 Basic Web Design</b><p>Building simple portfolio websites like this one.</p></div></div></section>
+
+<section id="experience"><h2>My <span>Experiences</span></h2><p class="sub">Real life learning</p><div class="grid"><div class="card"><b>🛒 Facebook Marketplace Seller</b><p>Learned real selling, customer handling, and pricing through online selling.</p></div><div class="card"><b>📣 School Marketing Activities</b><p>Joined school events, promotions, and group marketing projects in Section 4A.</p></div><div class="card"><b>🎤 Class Presentations</b><p>Presented marketing plans and business ideas in front of class.</p></div></div></section>
+
+<section id="achievements"><h2>My <span>Achievements</span></h2><p class="sub">Proud moments</p><div class="grid"><div class="card"><b>🏅 Academic Achievements</b><p>Consistent hard work and passing major subjects in BSBA Marketing Management.</p></div><div class="card"><b>🏆 Leadership</b><p>Trusted as a group leader in school projects and activities.</p></div><div class="card"><b>💡 Personal Project</b><p>Built my own personal portfolio website on GitHub Pages.</p></div></div></section>
+
+<section id="hobbies"><h2>My <span>Hobbies</span></h2><p class="sub">What I enjoy</p><div class="card"><p>🎮 Gaming &nbsp; 🎵 Music &nbsp; 🏀 Basketball &nbsp; 📱 Content Creation &nbsp; 🚗 Travel &nbsp; 🍔 Food Trip</p></div></section>
+
+<section id="goals"><h2>My <span>Goals</span></h2><p class="sub">Where I am going</p><div class="grid"><div class="card"><b>🎓 Short Term</b><p>Graduate in BSBA Marketing Management and build a strong portfolio.</p></div><div class="card"><b>💼 Mid Term</b><p>Work in marketing, sales, or social media for a growing company.</p></div><div class="card"><b>🚀 Long Term</b><p>Build my own business and help local brands in Opol and Cagayan de Oro grow.</p></div></div></section>
+
+<section id="community"><h2>My <span>Community</span></h2><p class="sub">Opol, Misamis Oriental</p><div class="card"><p>I am proud to be from <b style="color:#fff">Opol, Misamis Oriental</b>. I want to use what I learn in marketing to help our local businesses, support community events, and inspire other students to dream big.</p><br><p>📧 andrososmena@gmail.com<br>📍 Opol, Misamis Oriental, Philippines<br>📱 Facebook: Andro Sosmeña Jr.<br>🎓 BSBA Marketing Management • Section 4A • Opol Community College</p></div></section>
+
+<footer>© 2026 Andro Sosmeña Jr. • 4A_Sosmeña_PersonalPortfolio • BSBA Marketing Management - Section 4A • Opol, Misamis Oriental, PH • <span id="footerClock"></span></footer>
+
 <script>
 function tick(){
-  const now = new Date();
-  const time = now.toLocaleTimeString('en-PH',{timeZone:'Asia/Manila',hour:'2-digit',minute:'2-digit',second:'2-digit'});
-  const date = now.toLocaleDateString('en-PH',{timeZone:'Asia/Manila',weekday:'long',month:'long',day:'numeric',year:'numeric'});
-  document.getElementById('clock').textContent = '🕒 ' + time + ' • OPOL';
-  document.getElementById('clock2').textContent = time;
-  document.getElementById('date2').textContent = date;
+  var now = new Date();
+  var t = now.toLocaleTimeString('en-PH',{timeZone:'Asia/Manila',hour:'2-digit',minute:'2-digit',second:'2-digit'});
+  document.getElementById('topClock').textContent = t + ' PHT';
+  document.getElementById('footerClock').textContent = t + ' PHT';
 }
 tick(); setInterval(tick,1000);
 </script>
