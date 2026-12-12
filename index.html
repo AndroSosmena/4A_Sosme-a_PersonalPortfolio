@@ -6,41 +6,45 @@
 <title>4A_Sosmeña_PersonalPortfolio | BSBA Marketing Management</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:linear-gradient(180deg,#1a0a0a,#2b0a0a,#1a1a1a);color:#fff;overflow-x:hidden}
+body{background:#F5F0E6;background-image:linear-gradient(#e8e0cc 1px,transparent 1px),linear-gradient(90deg,transparent 70px,#f0a0a0 1px,transparent 1px);background-size:100% 32px,100% 100%;color:#222}
 a{color:inherit;text-decoration:none}
-.snow{position:fixed;top:-20px;z-index:100;pointer-events:none;color:#fff;animation:fall linear infinite;text-shadow:0 0 8px #fff}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-.topbar{background:#0d0d0d;padding:11px 4%;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;border-bottom:2px solid #ff1e1e;position:sticky;top:0;z-index:50}
-.topbar .right{color:#ff2b2b;font-weight:900;text-shadow:0 0 12px #ff2b2b}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 4%;background:#1f1f1f;border-bottom:1px solid #333;position:sticky;top:35px;z-index:49}
-.logo{display:flex;align-items:center;gap:12px}.logo-icon{width:50px;height:50px;border-radius:50%;background:linear-gradient(45deg,#ff1e1e,#dc143c);display:grid;place-items:center;font-weight:900;font-size:20px;box-shadow:0 0 25px #ff1e1e}
-.logo b{font-size:19px}.logo b span{color:#ff2b2b;text-shadow:0 0 12px #ff2b2b}.logo small{color:#aaa;font-size:10px;letter-spacing:3px}
-.menu{display:flex;gap:18px;font-size:14px;color:#ccc;flex-wrap:wrap}.menu a:hover{color:#ff2b2b}
-/* HOME - PHOTO RIGHT SIDE */
+.topbar{background:#8B0000;color:#fff;padding:11px 4%;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.topbar .right{font-weight:900}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 4%;background:#fff;border-bottom:3px solid #8B0000;position:sticky;top:37px;z-index:49}
+.logo{display:flex;align-items:center;gap:12px}.logo-icon{width:50px;height:50px;border-radius:50%;background:#8B0000;color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px}
+.logo b{font-size:19px;color:#222}.logo b span{color:#8B0000}.logo small{color:#777;font-size:10px;letter-spacing:3px}
+.menu{display:flex;gap:18px;font-size:14px;color:#444;flex-wrap:wrap}.menu a:hover{color:#8B0000}
+/* HOME - TEXT LEFT, PHOTO RIGHT */
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center;padding:50px 4%;max-width:1200px;margin:auto}
-.pill{display:inline-block;background:linear-gradient(90deg,#ff1e1e,#dc143c);padding:8px 16px;border-radius:20px;font-size:12px;font-weight:900;letter-spacing:1px;box-shadow:0 0 20px #ff1e1e}
-.hero h1{font-size:58px;line-height:1;margin:16px 0}.hero h1 span{color:#ff2b2b;text-shadow:0 0 25px #ff1e1e}
-.tagline{font-size:20px;font-weight:800;color:#fff}
-.hero p{color:#ddd;line-height:1.7;margin-top:16px;font-size:16px}.hero p b{color:#fff}
-.loc{margin-top:14px;color:#ff8a8a;font-weight:700}
-.btns{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}.btn{background:linear-gradient(90deg,#ff1e1e,#dc143c);padding:13px 22px;border-radius:30px;font-weight:900;box-shadow:0 0 20px #ff1e1e}.btn2{border:1px solid #666;padding:13px 22px;border-radius:30px}
-.hero-photo{border-radius:20px;padding:8px;background:linear-gradient(45deg,#ff1e1e,#fff,#dc143c,#fff);box-shadow:0 0 40px #ff1e1e;transform:rotate(2deg)}
-.hero-photo img{width:100%;height:520px;object-fit:cover;object-position:top;border-radius:14px;display:block}
+.pill{display:inline-block;background:#8B0000;color:#fff;padding:8px 16px;border-radius:20px;font-size:12px;font-weight:900;letter-spacing:1px}
+.hero h1{font-size:58px;line-height:1;margin:16px 0;color:#111}.hero h1 span{color:#8B0000}
+.welcome{font-size:22px;font-weight:800;color:#111}
+.hero p{color:#333;line-height:1.7;margin-top:14px;font-size:16px}.hero p b{color:#000}
+.loc{margin-top:14px;color:#8B0000;font-weight:800}
+.btns{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}.btn{background:#8B0000;color:#fff;padding:13px 22px;border-radius:30px;font-weight:900}.btn2{border:2px solid #8B0000;color:#8B0000;padding:13px 22px;border-radius:30px;font-weight:800;background:#fff}
+/* PHOTO FLIP */
+.photo-flip{perspective:1000px;cursor:pointer;height:520px}
+.photo-inner{position:relative;width:100%;height:100%;transition:transform .8s;transform-style:preserve-3d}
+.photo-flip.flipped .photo-inner{transform:rotateY(180deg)}
+.photo-front,.photo-back{position:absolute;inset:0;border-radius:18px;backface-visibility:hidden;overflow:hidden;border:5px solid #8B0000;box-shadow:0 10px 30px rgba(139,0,0,.3)}
+.photo-front img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.photo-back{background:#8B0000;transform:rotateY(180deg);display:grid;place-items:center;text-align:center;color:#fff;padding:30px}
+.photo-back h3{font-size:32px;line-height:1.2}.photo-back p{margin-top:12px;line-height:1.6;color:#ffdada}
+.hint-photo{text-align:center;color:#8B0000;font-weight:800;font-size:13px;margin-top:10px}
 section{max-width:1100px;margin:auto;padding:35px 4%}
-h2{font-size:32px}h2 span{color:#ff2b2b;text-shadow:0 0 15px #ff2b2b}.sub{color:#aaa;margin:8px 0 20px}
-.about-box{background:#242424;border:1px solid #444;border-left:6px solid #ff1e1e;padding:24px;border-radius:16px;line-height:1.8;color:#ddd}
-.about-box b{color:#fff}
-/* FLIP CARDS - CLICKABLE */
+h2{font-size:32px;color:#111}h2 span{color:#8B0000}.sub{color:#666;margin:8px 0 20px}
+.about-box{background:#fff;border:1px solid #ddd;border-left:6px solid #8B0000;padding:24px;border-radius:12px;line-height:1.8;color:#333;box-shadow:0 4px 15px rgba(0,0,0,.08)}
+.about-box b{color:#000}
 .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
 .flip{perspective:1000px;cursor:pointer;height:210px}
 .flip-inner{position:relative;width:100%;height:100%;transition:transform .8s;transform-style:preserve-3d}
 .flip.flipped .flip-inner{transform:rotateY(180deg)}
-.flip-front,.flip-back{position:absolute;inset:0;border-radius:16px;padding:22px;backface-visibility:hidden;border:1px solid #444}
-.flip-front{background:linear-gradient(135deg,#2b2b2b,#1a1a1a);border-top:4px solid #ff1e1e}.flip-front b{color:#ff4d4d;font-size:18px}.flip-front p{color:#bbb;margin-top:8px;line-height:1.6;font-size:14px}.flip-front small{color:#ff8a8a;font-weight:800}
-.flip-back{background:linear-gradient(135deg,#ff1e1e,#dc143c);transform:rotateY(180deg);display:grid;place-items:center;text-align:center}.flip-back b{font-size:18px}.flip-back p{margin-top:6px;font-size:14px;opacity:.95}
-.hint{text-align:center;color:#ff8a8a;font-size:13px;margin-top:10px}
-footer{border-top:1px solid #333;padding:22px;text-align:center;color:#888;background:#0d0d0d;font-size:13px}
-@media(max-width:800px){.hero{grid-template-columns:1fr}.hero h1{font-size:42px}.hero-photo img{height:420px}.grid{grid-template-columns:1fr}.menu{display:none}}
+.flip-front,.flip-back{position:absolute;inset:0;border-radius:14px;padding:22px;backface-visibility:hidden;border:1px solid #ddd}
+.flip-front{background:#fff;border-top:4px solid #8B0000}.flip-front b{color:#8B0000;font-size:18px}.flip-front p{color:#555;margin-top:8px;line-height:1.6;font-size:14px}.flip-front small{color:#8B0000;font-weight:800}
+.flip-back{background:#8B0000;transform:rotateY(180deg);display:grid;place-items:center;text-align:center;color:#fff}.flip-back b{font-size:18px}.flip-back p{margin-top:6px;font-size:14px;color:#ffdada}
+.hint{text-align:center;color:#8B0000;font-size:13px;margin-top:10px;font-weight:700}
+footer{border-top:3px solid #8B0000;padding:22px;text-align:center;color:#666;background:#fff;font-size:13px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero h1{font-size:42px}.photo-flip{height:420px}.grid{grid-template-columns:1fr}.menu{display:none}}
 </style>
 </head>
 <body>
@@ -55,29 +59,37 @@ footer{border-top:1px solid #333;padding:22px;text-align:center;color:#888;backg
 <div class="menu"><a href="#home">Home</a><a href="#about">About Me</a><a href="#education">Education</a><a href="#skills">My Skills</a><a href="#experience">Experiences</a><a href="#goals">My Goals</a><a href="#community">Community</a></div>
 </nav>
 
-<!-- HOME - TEXT LEFT, PHOTO RIGHT -->
 <div class="hero" id="home">
 <div>
-<div class="pill">❄️ DIGITAL PORTFOLIO • SECTION 4A • LIVE</div>
+<div class="pill">DIGITAL PORTFOLIO • SECTION 4A • LIVE</div>
 <h1>Andro Agbu<br><span>Sosmeña Jr.</span></h1>
-<div class="tagline">“Innovative in Marketing • Initiator in Groups • Devoted Christian”</div>
-<p>Welcome to my portfolio. I study <b>Marketing Management in Opol Community College (OCC)</b> and I have years of working in <b>Food Related Business like McDonald, WL Food Factory and street food family business in my teenage days.</b></p>
+<div class="welcome">Welcome to my Digital Portfolio, I am a Marketing Management Student</div>
+<p><b>“Innovative in Marketing • Initiator in Groups • Devoted Christian”</b></p>
+<p>I study <b>Marketing Management in Opol Community College (OCC)</b> and I have years of working in <b>Food Related Business like McDonald, WL Food Factory and street food family business in my teenage days.</b></p>
 <p>I also <b>Trade and Sell in Facebook Marketplace (mostly bike parts).</b> A <b>devoted Christian</b> and competent both in my working days and my studies, <b>Highly Competitive, Responsible and Family oriented.</b></p>
 <div class="loc">🏠 Lives in Canitoan, Misamis Oriental &nbsp;|&nbsp; 🎓 Studies in Opol, Misamis Oriental</div>
 <div class="btns"><a class="btn" href="#about">Explore My Story →</a><a class="btn2" href="#community">My Community</a></div>
 </div>
-<div class="hero-photo"><img src="Profile.jpg" alt="Andro Agbu Sosmeña Jr."></div>
+<div>
+<div class="photo-flip" onclick="this.classList.toggle('flipped')">
+<div class="photo-inner">
+<div class="photo-front"><img src="Profile.jpg" alt="Andro Agbu Sosmeña Jr."></div>
+<div class="photo-back"><div><h3>Section 4A<br>Marketing Management</h3><p>BSBA Marketing Management<br>Opol Community College<br>Opol, Misamis Oriental<br><br>Andro Agbu Sosmeña Jr.<br>Canitoan, Misamis Oriental<br><br>Click again to flip back</p></div></div>
+</div>
+</div>
+<div class="hint-photo">👆 Click my photo to flip!</div>
+</div>
 </div>
 
 <section id="about"><h2>About <span>Me</span></h2><p class="sub">Who is Andro?</p><div class="about-box">Hi! I'm <b>Andro Agbu Sosmeña Jr.</b> — <b>Born and raised in Canitoan, Misamis Oriental.</b> While I'm ambitious, devoted in my Faith, I also believe that <b>the less you have, the happier you get</b>, seeing the beauty of minimalism. I'm also selling and trading in Facebook Marketplace and I'm still helping our Street Food Business with my Father and I'm also centered in Family.</div></section>
 
-<section id="education"><h2>My <span>Education</span></h2><p class="sub">Click the box to flip 👆</p><div class="grid">
-<div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-front"><b>🏫 Secondary Education</b><p><b style="color:#fff">Misamis Oriental General Comprehensive High School</b><br>Junior & Senior High</p><small>CLICK TO FLIP →</small></div><div class="flip-back"><div><b>✏️ Journalism - Cartooning</b><p>In high school, I joined Journalism specifically Cartooning. It taught me creativity, storytelling, and how to express ideas with humor and meaning — skills I still use in marketing today.</p></div></div></div></div>
-<div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-front"><b>🎓 Tertiary Education</b><p><b style="color:#fff">Opol Community College</b><br>BSBA Marketing Management - Section 4A<br>Opol, Misamis Oriental</p><small>CLICK TO FLIP →</small></div><div class="flip-back"><div><b>📣 Marketing Student</b><p>In OCC, I learned real marketing, branding, and business. I bring my real work experience from food business and Marketplace selling into every class project.</p></div></div></div></div>
+<section id="education"><h2>My <span>Education</span></h2><p class="sub">Click the box to flip</p><div class="grid">
+<div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-front"><b>🏫 Secondary Education</b><p><b style="color:#000">Misamis Oriental General Comprehensive High School</b><br>Junior & Senior High</p><small>CLICK TO FLIP →</small></div><div class="flip-back"><div><b>✏️ Journalism - Cartooning</b><p>In high school, I joined Journalism specifically Cartooning. It taught me creativity, storytelling, and how to express ideas with humor and meaning — skills I still use in marketing today.</p></div></div></div></div>
+<div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-front"><b>🎓 Tertiary Education</b><p><b style="color:#000">Opol Community College</b><br>BSBA Marketing Management - Section 4A<br>Opol, Misamis Oriental</p><small>CLICK TO FLIP →</small></div><div class="flip-back"><div><b>📣 Marketing Student</b><p>In OCC, I learned real marketing, branding, and business. I bring my real work experience from food business and Marketplace selling into every class project.</p></div></div></div></div>
 <div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-front"><b>💼 Real Life School</b><p>McDonald • WL Food Factory • Street Food Family Business</p><small>CLICK TO FLIP →</small></div><div class="flip-back"><div><b>🔥 Learned By Doing</b><p>Years of real work taught me discipline, patience, customer service, and hard work — things no textbook can teach.</p></div></div></div></div>
 </div></section>
 
-<section id="skills"><h2>My <span>Skills</span></h2><p class="sub">Click the box to flip 👆</p><div class="grid">
+<section id="skills"><h2>My <span>Skills</span></h2><p class="sub">Click the box to flip</p><div class="grid">
 <div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-front"><b>🏆 Highly Competitive</b><p>I don't give up easily. I always give my best in school, work, and group projects.</p><small>CLICK TO FLIP →</small></div><div class="flip-back"><div><b>🔥 Competitive Spirit</b><p>Competition pushes me to grow. I use it to improve myself, not to bring others down.</p></div></div></div></div>
 <div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-front"><b>📣 Marketing & Sales</b><p>Branding, selling, and promoting products — from bike parts to street food.</p><small>CLICK TO FLIP →</small></div><div class="flip-back"><div><b>💡 Real Selling</b><p>Facebook Marketplace taught me real pricing, negotiation, and customer handling.</p></div></div></div></div>
 <div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-front"><b>🎨 Cartooning & Creativity</b><p>Journalism cartooning — creative, funny, and meaningful visuals.</p><small>CLICK TO FLIP →</small></div><div class="flip-back"><div><b>✏️ Creative Mind</b><p>I love turning ideas into drawings, posters, and content that people remember.</p></div></div></div></div>
@@ -110,13 +122,6 @@ function tick(){
   document.getElementById('footerClock').textContent = t + ' PHT';
 }
 tick(); setInterval(tick,1000);
-// SNOW
-for(let i=0;i<40;i++){
-  let s=document.createElement('div'); s.className='snow'; s.textContent='❄';
-  s.style.left=Math.random()*100+'vw'; s.style.fontSize=(10+Math.random()*18)+'px';
-  s.style.animationDuration=(4+Math.random()*6)+'s'; s.style.animationDelay=(Math.random()*5)+'s';
-  s.style.opacity=0.4+Math.random()*0.6; document.body.appendChild(s);
-}
 </script>
 </body>
 </html>
